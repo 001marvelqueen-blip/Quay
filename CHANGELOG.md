@@ -102,6 +102,8 @@ docs:check-env-docs` keeps it in step with the code.
 
 ### Added
 
+- `DELETE /invoices/:id/client-data` (issue #616), only while `INVOICES_ENABLED` is on: erases
+  the client's name, email and address from one invoice and keeps the accounting record.
 - A shared Countdown component for accept and release deadlines (issue #712):
   it shows the label, time left (days/hours, or `m:ss` below an hour) and the
   absolute deadline with its time zone, and its polite screen-reader
