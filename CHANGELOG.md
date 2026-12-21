@@ -102,6 +102,11 @@ docs:check-env-docs` keeps it in step with the code.
 
 ### Added
 
+- A shared Countdown component for accept and release deadlines (issue #712):
+  it shows the label, time left (days/hours, or `m:ss` below an hour) and the
+  absolute deadline with its time zone, and its polite screen-reader
+  announcement is only on while urgent. The pure formatting helpers accept a
+  deadline in ledger seconds and match the contract's exact-second boundaries.
 - `OFFRAMP_RATE_SOURCE=intel`: indicative cash-out quotes from Stellar Intel's
   rate comparison, for the anchor being cashed out through, with a fallback to
   the `static` or `http` settings. A market reference is labelled as one, and
