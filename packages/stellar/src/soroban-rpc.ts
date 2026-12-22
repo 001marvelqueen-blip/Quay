@@ -107,5 +107,3 @@ export async function assertRpcNetwork(rpcClient: SorobanRpc, networkPassphrase:
     throw new Error(`RPC network mismatch: expected ${networkPassphrase}, got ${actual}`);
   }
 }
-EOF
-echo done
