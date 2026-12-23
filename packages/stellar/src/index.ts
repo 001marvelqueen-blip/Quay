@@ -11,5 +11,6 @@ export * from "./protect-preflight";
 export * from "./horizon-watcher";
 export * from "./streaming-horizon-watcher";
 export * from "./stellar-rail";
+export * from "./soroban-rpc";
 export * from "./protect-events";
 export * from "./sep7-tx";
