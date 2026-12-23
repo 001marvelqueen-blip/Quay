@@ -24,4 +24,5 @@ export * from "./kyc/select";
 
 // Validation schemas
 export * from "./schemas";
+export * from "./domain/protected-refund";
 export * from "./domain/protected-deadlines";
